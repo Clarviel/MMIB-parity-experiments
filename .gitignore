@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.idea/
+.vscode/
+
+# Runtime outputs are intentionally kept outside the published result snapshot.
+run_logs/
+results_runtime/
+results/models/
+results/tb_logs/
+wandb/
+
+# Large local artifacts and private paper drafts.
+*.pt
+*.pth
+*.ckpt
+*.pdf~
+MMIB/doc/
+

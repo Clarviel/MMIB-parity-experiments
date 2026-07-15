@@ -1,0 +1,9 @@
+algo = "indep"
+controller = "mmib_controller"
+learner = "mmib_learner"
+buffer = "episode_replay_buffer"
+train_action_mode = "multinomial"
+eval_action_mode = "greedy"
+beta_ib = 0.0
+use_mean_field = False
+mine_updates = 0

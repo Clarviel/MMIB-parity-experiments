@@ -1,0 +1,196 @@
+{
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "method": "mmib_ib",
+      "check": "condition_mode_coverage",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/baseline/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/baseline/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_002/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_002/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_005/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_005/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_010/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_010/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_020/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/noise_020/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_010/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_010/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_030/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_030/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_050/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_050/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_100/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_ib",
+      "check": "mmib_ib/drop_100/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "condition_mode_coverage",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/baseline/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/baseline/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_002/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_002/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_005/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_005/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_010/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_010/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_020/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/noise_020/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_010/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_010/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_030/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_030/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_050/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_050/stochastic",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_100/greedy",
+      "passed": true
+    },
+    {
+      "method": "mmib_noib",
+      "check": "mmib_noib/drop_100/stochastic",
+      "passed": true
+    }
+  ]
+}
