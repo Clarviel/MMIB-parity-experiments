@@ -19,6 +19,8 @@ LOG_DIR = ROOT / "results" / "partial_v1_seed42" / "logs"
 RESULT_DIR = ROOT / "results" / "partial_v1_seed42"
 OUT_DIR = RESULT_DIR / "plots" / "ieee"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
+MAX_STEP = 800_000
+MAX_STEP_K = MAX_STEP / 1000.0
 
 # Okabe-Ito inspired palette: colorblind-friendly and print-safe.
 RUNS = {
@@ -89,9 +91,12 @@ def parse_log(path):
         m = EVAL_RE.search(line)
         if m:
             row = m.groupdict()
+            step = int(row["step"])
+            if step > MAX_STEP:
+                continue
             eval_rows.append(
                 {
-                    "step": int(row["step"]),
+                    "step": step,
                     "episode": int(row["episode"]),
                     "greedy": float(row["greedy"]),
                     "stochastic": float(row["stochastic"]),
@@ -105,10 +110,13 @@ def parse_log(path):
         m = EPISODE_RE.search(line)
         if m:
             episode = int(m.group("episode"))
+            step = episode * 200
+            if step > MAX_STEP:
+                continue
             train_rows.append(
                 {
                     "episode": episode,
-                    "step": episode * 200,
+                    "step": step,
                     "reward": float(m.group("reward")),
                 }
             )
@@ -165,15 +173,6 @@ def save(fig, basename):
     plt.close(fig)
 
 
-def max_step(data, split):
-    steps = []
-    for method in RUNS:
-        rows = data[method][split]
-        if rows:
-            steps.append(k_steps(rows)[-1])
-    return max(steps) if steps else 0.0
-
-
 def add_top_legend(fig, axes, ncol=3):
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(
@@ -210,7 +209,7 @@ def plot_eval_metric(data, metric, name, ylabel):
         )
 
     ax.set_ylim(-175, -105)
-    ax.set_xlim(0, max_step(data, "eval") + 20)
+    ax.set_xlim(0, MAX_STEP_K)
     beautify(ax, ylabel)
     add_top_legend(fig, [ax])
     fig.subplots_adjust(top=0.84, left=0.15, right=0.98, bottom=0.22)
@@ -244,7 +243,7 @@ def plot_eval_two_panel(data):
             )
         ax.set_title(title, pad=2.0)
         ax.set_ylim(-175, -105)
-        ax.set_xlim(0, max_step(data, "eval") + 20)
+        ax.set_xlim(0, MAX_STEP_K)
         beautify(ax, "Evaluation reward")
 
     axes[1].set_ylabel("")
@@ -274,7 +273,7 @@ def plot_train(data):
         )
 
     ax.set_ylim(-195, -80)
-    ax.set_xlim(0, max_step(data, "train") + 20)
+    ax.set_xlim(0, MAX_STEP_K)
     beautify(ax, "Training reward, MA(7)")
     add_top_legend(fig, [ax])
     fig.subplots_adjust(top=0.84, left=0.15, right=0.98, bottom=0.22)
